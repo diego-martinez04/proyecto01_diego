@@ -1,0 +1,12 @@
+C:\Diego Martínez 24535\p01_HolaMundo\p01_HolaMundo\bin\Debug\p01_HolaMundo.exe.config
+C:\Diego Martínez 24535\p01_HolaMundo\p01_HolaMundo\bin\Debug\p01_HolaMundo.exe
+C:\Diego Martínez 24535\p01_HolaMundo\p01_HolaMundo\bin\Debug\p01_HolaMundo.pdb
+C:\Diego Martínez 24535\p01_HolaMundo\p01_HolaMundo\bin\Debug\p01_HolaMundo.xml
+C:\Diego Martínez 24535\p01_HolaMundo\p01_HolaMundo\obj\Debug\p01_HolaMundo.vbprojAssemblyReference.cache
+C:\Diego Martínez 24535\p01_HolaMundo\p01_HolaMundo\obj\Debug\p01_HolaMundo.Form1.resources
+C:\Diego Martínez 24535\p01_HolaMundo\p01_HolaMundo\obj\Debug\p01_HolaMundo.Resources.resources
+C:\Diego Martínez 24535\p01_HolaMundo\p01_HolaMundo\obj\Debug\p01_HolaMundo.vbproj.GenerateResource.cache
+C:\Diego Martínez 24535\p01_HolaMundo\p01_HolaMundo\obj\Debug\p01_HolaMundo.vbproj.CoreCompileInputs.cache
+C:\Diego Martínez 24535\p01_HolaMundo\p01_HolaMundo\obj\Debug\p01_HolaMundo.exe
+C:\Diego Martínez 24535\p01_HolaMundo\p01_HolaMundo\obj\Debug\p01_HolaMundo.xml
+C:\Diego Martínez 24535\p01_HolaMundo\p01_HolaMundo\obj\Debug\p01_HolaMundo.pdb
